@@ -17,7 +17,7 @@ async function getWeather() {
     const temp = data.current_condition[0].temp_C;
     const desc = data.current_condition[0].weatherDesc[0].value;
 
-    console.log(`Weather in ${city}: ${15}°C,Clear sky`);
+    console.log(`Weather in ${city}: ${5}°C,Clear sky`);
   } catch (err) {
     console.log("Error fetching weather");
   }
